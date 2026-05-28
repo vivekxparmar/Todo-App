@@ -61,7 +61,7 @@ const TodoList = () => {
           📝
         </div>
         <p className="text-zinc-400 font-medium text-sm">No notes yet</p>
-        <p className="text-zinc-600 text-xs">
+        <p className="text-zinc-600 text-[14px] font-medium">
           Hit <span className="text-emerald-500">New Note</span> above to get
           started
         </p>
