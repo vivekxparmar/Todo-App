@@ -1,4 +1,5 @@
 import React from "react";
+import { createPortal } from "react-dom";
 import { MdDelete } from "react-icons/md";
 import { useSelector, useDispatch } from "react-redux";
 import { removeTodo } from "../Features/todoSlice";
@@ -6,7 +7,8 @@ import EditTodo from "./EditTodo";
 
 const ConfirmDelete = ({ id, open, setOpen }) => {
   const dispatch = useDispatch();
-  return (
+
+  return createPortal(
     <div
       onClick={() => setOpen(false)}
       className={`fixed inset-0 z-40 bg-black/60 backdrop-blur-sm flex items-center justify-center px-4 transition-all duration-200
@@ -42,7 +44,8 @@ const ConfirmDelete = ({ id, open, setOpen }) => {
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 };
 

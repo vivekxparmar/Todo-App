@@ -13,7 +13,7 @@ const App = () => {
           <h1 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
             Todo App
           </h1>
-          <p className="mt-1 text-sm text-zinc-500">
+          <p className="mt-1 text-sm font-medium text-zinc-500">
             Stay organised, stay focused.
           </p>
         </div>
